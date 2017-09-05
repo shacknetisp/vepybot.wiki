@@ -10,8 +10,8 @@ By default it includes an IRC plugin, as well as a minimal `plainsocket` plugin 
 ### Quick Start
 Copy config.py.example in userdata to config.py and run with `python3 run.py`.
 
-### [Guide](doc/guide)
-There is an introduction to Vepybot [here](doc/guide).
+### [[Guide|Guide]]
+There is an introduction to Vepybot [[here|Guide]].
 
 ### Proxy Support
 Vepybot's IRC protocol can connect via a SOCKS5 proxy (e.g. Tor), and all it's HTTP functions can also have a SOCKS5 proxy applied.
